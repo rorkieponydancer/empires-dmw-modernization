@@ -1,0 +1,132 @@
+; DX8HRTnLDisplay proxy. Every fix is off except match4k_fix, menu_res_fix, vd_fix, mipaniso_fix, wide_rt_fix, water_cap_fix, landcap_fix, fogtex_fix, hd, menu_tex_fix, log_tex_fix, vicar_abilities, and climate_select.
+; water_style=pale is the do-nothing value. Only the token teal changes the sheet.
+; window_fix=1 turns on every win_* piece. Each win_* is also its own switch.
+; win_modes=1 hooks GetMode and GetModeCount. It does not add modes.
+; win_inject=0 leaves GetAdapterModeCount at the driver count.
+; menu_res_fix=1 keeps 1920 and 2048 in the options list. water_diag=0 leaves the per-draw water log off. A missing water_diag key is 0. mode_log=0.
+[edmw]
+show_fps=0
+log_frame_times=0
+log_getdevice=0
+log_diag=0
+vsync=0
+; hd=1 loads textures_hd through edmw_hd.idx. hd_set=4 is the 4x set.
+; 0 leaves the game's own textures. A missing hd key is off. A missing hd_set is 2.
+hd=1
+hd_set=4
+; snowhill_adjust=1 retargets paintedrockcliff sheets to textures/snowground.dds
+; on a winter map. A missing key is 0.
+snowhill_adjust=1
+; snowhill_diag=1 writes one line per map to edmw_present.log. A missing key is 0.
+snowhill_diag=0
+; snowhill_plains=1 uses GrasslandsCliff and GrasslandsCliff2. A missing key is 0.
+snowhill_plains=0
+; snowhill_edge=1 fills a missing snow border. A missing key is 0.
+snowhill_edge=1
+; snowhill_match=1 draws winter cliff and edge tiles with the snow ground
+; draw. A missing key is 0. The border atlas stays the transition blend.
+snowhill_match=1
+; wasd_cam=1 scrolls the camera with W A S D as well as the arrow keys.
+; A missing key is 0. Hotkeys that used those letters move in memory.
+wasd_cam=1
+; zoom_slider=1 adds the video-page zoom slider. 500 is the stock picture.
+; 1000 is the far end. A missing key is 0. The value is not saved.
+zoom_slider=1
+; snowtree_fix=1 loads leafless plains trunks for Dead Tree 1/2/3 on a winter map. A missing key is 0.
+snowtree_fix=1
+snowtree_name=0
+aniso=0
+msaa=0
+hd_collect=0
+water_style=pale
+water_keep_stage1=0
+water_close_keep=0
+wide_rt_fix=1
+; wide_refl_fix=1 draws the stride-36 additive glint at any width.
+; A missing key is 0, which still drops that sheet when the target is at least 2000 wide.
+wide_refl_fix=1
+water_validate_d3d8=0
+water_caller_log=0
+water_no_bump=0
+mipaniso_fix=1
+flat2_log=0
+mem_log=0
+zoom_log=0
+sea_log=0
+quality_log=0
+select_log=0
+select_fix=0
+vd_log=0
+vd_fix=1
+nowater_log=0
+nowater_fix=0
+trafalgar_log=0
+trafalgar_fix=0
+nofog_log=0
+no_distance_fog=0
+offmap_log=0
+offmap_brown=0
+fow_fix=0
+fow_vis_fog=0
+fow_vis_fog_water=0
+waterlod_fix=0
+; climate_select=1 adds Random, Desert, Plains, and Snow on Play Random Map.
+; Desert writes 2, Plains writes 0, and Snow writes 100 at EERandomMap+0x4A0.
+; Random leaves the stock value. A missing key is off.
+climate_select=1
+; climate_sync=1 appends the host's climate pick to the options stream.
+; 0 leaves that stream exactly as the stock game writes it. A missing key is 0.
+climate_sync=1
+fow_probe=0
+farwater_log=0
+farwater_fix=0
+fogtex_log=0
+; fogtex_fix=1 raises the fog shroud compares to 65536 vertices and 393216
+; indices, and any fog lock still at its stock immediate. 0 leaves 9000
+; vertices and 18432 indices. A missing key is 1.
+fogtex_fix=1
+watercap_fix=0
+water_cap_fix=1
+; landcap_fix=1 raises DrawTerrain and DrawTerrainEdge, plus the terrain
+; lock and the shared buffers those sheets write, to 65536 vertices and
+; 393216 indices. 0 leaves 9000 vertices and 18432 indices. A missing key is 1.
+landcap_fix=1
+; vicar_swap=0 leaves each civ's own priest. A missing key is off.
+vicar_swap=0
+; vicar_abilities=1 copies Vicar 827's gameplay numbers onto Cardinal 872,
+; Sorcerer 901, and Monk 928 when the database loads. A missing key is off.
+vicar_abilities=0
+snow_log=0
+slot_log=0
+crash_load_null=0
+crash_boot_null=0
+crash_cam_null=0
+texture_depth_32=0
+water_far_indices=0
+obj_log=0
+tex_life_log=0
+; menu_tex_fix=1 drops a reused texture wrapper's old HD name when the
+; Direct3D texture is created again at the same address. 0 keeps that name.
+menu_tex_fix=1
+logobj_log=0
+; log_tex_fix=1 loads the rebuilt wood planks for amb_xlog1/2/3.
+; The copies under textures_hd are static and are not wood. 0 uses those.
+log_tex_fix=1
+resfog_fix=0
+resfog_log=0
+resfog_diag=0
+; flare_fix=1 draws the minimap flare bitmap for a live request id.
+; 0 keeps the stock branch that only draws when the id is -1.
+flare_fix=1
+match4k_fix=1
+window_fix=1
+win_modes=0
+win_inject=0
+win_borderless=0
+win_parsec=0
+win_adapter=0
+win_checkfmt=0
+win_devretry=0
+menu_res_fix=1
+mode_log=0
+water_diag=0
