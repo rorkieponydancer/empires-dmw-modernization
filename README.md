@@ -32,11 +32,16 @@ The DLL is written to `DX8HRTnLDisplay.dll` in this folder.
 
 ## Install
 
-1. In the game folder, rename the stock `DX8HRTnLDisplay.dll` to `DX8HRTnLDisplay.orig`.
-2. Copy the compiled `DX8HRTnLDisplay.dll` and your `edmw_d3d.ini` next to that file.
-3. For HD art, also add `edmw_hd.idx` and `textures_hd\` from the pack linked above.
+### Option 1: Ready-to-use mod pack (easiest)
+1. Start with a clean **GOG v1.3** install (back up your folder first).
+2. Download and extract the `.rar` from [Google Drive](https://drive.google.com/file/d/1hqTuJkAb1Ip1kcUy6EA51uZlSharoeLt/view?usp=sharing).
+3. Copy all files and folders *inside* the extracted mod folder directly into your main `Empires: DMW` folder and overwrite when prompted.
+4. Launch `Empires_DMW.exe` as normal.
 
-The proxy loads `DX8HRTnLDisplay.orig`. Keep your own legally obtained game files. This repository does not distribute them.
+### Option 2: Building `DX8HRTnLDisplay.dll` from source
+1. In your stock GOG v1.3 game folder, rename `DX8HRTnLDisplay.dll` to `DX8HRTnLDisplay.orig`.
+2. Copy your compiled `DX8HRTnLDisplay.dll` and `edmw_d3d.ini` (copied from `edmw_d3d.ini.example`) next to it.
+3. For 4x HD textures, also copy `edmw_hd.idx` and `textures_hd\` from the Google Drive pack.
 
 ## Widescreen floats in the stock exe
 
