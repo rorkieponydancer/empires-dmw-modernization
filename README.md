@@ -8,9 +8,8 @@ A Direct3D 9 proxy (`DX8HRTnLDisplay.dll`) for the stock GOG v1.3 game. It does 
 - 4x HD texture loader (`hd=1`, `hd_set=4`) through `edmw_hd.idx` and a `textures_hd` folder.
 - In-game zoom slider on the video page.
 - WASD camera panning, alongside the arrow keys.
+- Climate selector
 - Snow climate on random maps, including the choice the host sends in multiplayer.
-- Minimap flare bitmap for a live flare request.
-- Vicar ability numbers applied to the other priests when the database loads.
 
 Copy `edmw_d3d.ini.example` to `edmw_d3d.ini` and edit that copy. Every `*_diag` flag in the example is 0.
 
