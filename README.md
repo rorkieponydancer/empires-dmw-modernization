@@ -1,6 +1,6 @@
 # Empires: Dawn of the Modern World modernization
 
-A Direct3D 9 proxy (`DX8HRTnLDisplay.dll`) for the stock GOG v1.3.6437 game. It does not include the game, the HD textures, or a patched executable.
+A Direct3D 9 proxy (`DX8HRTnLDisplay.dll`) for the stock GOG v1.3 game. It does not include the game, the HD textures, or a patched executable.
 
 ## Features
 
@@ -13,7 +13,7 @@ A Direct3D 9 proxy (`DX8HRTnLDisplay.dll`) for the stock GOG v1.3.6437 game. It 
 
 Copy `edmw_d3d.ini.example` to `edmw_d3d.ini` and edit that copy. Every `*_diag` flag in the example is 0.
 
-A ready-to-copy mod folder are at <https://drive.google.com/file/d/1hqTuJkAb1Ip1kcUy6EA51uZlSharoeLt/view?usp=sharing>.
+A ready-to-copy mod folder is at <https://drive.google.com/file/d/1hqTuJkAb1Ip1kcUy6EA51uZlSharoeLt/view?usp=sharing>.
 
 ## Build
 
